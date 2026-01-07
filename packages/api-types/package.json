@@ -1,5 +1,5 @@
 {
-  "name": "@tanstack-router-hono-cloudflare/api-types",
+  "name": "@tanstack-app/api-types",
   "private": true,
   "version": "0.0.0",
   "type": "module",
@@ -12,6 +12,6 @@
     "typecheck": "tsc --noEmit"
   },
   "dependencies": {
-    "@tanstack-router-hono-cloudflare/worker": "workspace:*"
+    "@tanstack-app/worker": "workspace:*"
   }
 }

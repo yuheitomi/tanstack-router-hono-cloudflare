@@ -1,5 +1,5 @@
 {
-  "name": "@tanstack-router-hono-cloudflare/web",
+  "name": "@tanstack-app/web",
   "private": true,
   "type": "module",
   "scripts": {
@@ -11,7 +11,7 @@
   },
   "dependencies": {
     "@tailwindcss/vite": "^4.0.6",
-    "@tanstack-router-hono-cloudflare/api-types": "workspace:*",
+    "@tanstack-app/api-types": "workspace:*",
     "@tanstack/react-devtools": "^0.9.1",
     "@tanstack/react-query": "^5.66.5",
     "@tanstack/react-query-devtools": "^5.84.2",

@@ -1,5 +1,5 @@
 {
-  "name": "@tanstack-router-hono-cloudflare/worker",
+  "name": "@tanstack-app/worker",
   "type": "module",
   "exports": {
     "./types": {

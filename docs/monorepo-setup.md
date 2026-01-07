@@ -92,12 +92,12 @@ Implement `packages/api-types/src/index.ts`:
 
 Add the workspace dependency in `apps/web/package.json`:
 
-- `@tanstack-router-hono-cloudflare/api-types: "workspace:*"`
+- `@tanstack-app/api-types: "workspace:*"`
 
 ## 5) Wire typed Hono RPC client usage in the web app
 
 - Create an RPC client in `apps/web/src/lib/api/client.ts`:
-  - `import type { AppType } from "@.../api-types"`
+  - `import type { AppType } from "@tanstack-app/api-types"`
   - `import { hc } from "hono/client"`
   - `export const client = hc<AppType>("/")`
 - Use it from React Query hooks (example: `apps/web/src/lib/api/queries.ts`):
@@ -124,5 +124,5 @@ pnpm build
 - Deploy worker (serves API + built web assets):
 
 ```bash
-pnpm --filter @tanstack-router-hono-cloudflare/worker deploy
+pnpm --filter @tanstack-app/worker deploy
 ```

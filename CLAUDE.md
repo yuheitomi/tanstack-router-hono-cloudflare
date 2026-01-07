@@ -18,13 +18,13 @@ pnpm lint:fix      # Auto-fix
 
 # Tests
 pnpm test          # All tests
-pnpm --filter @tanstack-router-hono-cloudflare/web test  # Web tests only
+pnpm --filter @tanstack-app/web test  # Web tests only
 
 # Deploy worker to Cloudflare
-pnpm --filter @tanstack-router-hono-cloudflare/worker deploy
+pnpm --filter @tanstack-app/worker deploy
 
 # Generate Cloudflare binding types
-pnpm --filter @tanstack-router-hono-cloudflare/worker cf-typegen
+pnpm --filter @tanstack-app/worker cf-typegen
 ```
 
 ## Architecture
@@ -43,7 +43,7 @@ packages/
 
 **Typed API Client**: The web app uses Hono's RPC client for type-safe API calls:
 
-- Worker exports `AppType` via package exports (`@.../worker/types`)
+- Worker exports `AppType` via package exports (`@tanstack-app/worker/types`)
 - `packages/api-types` depends on worker and re-exports the type
 - `apps/web/src/lib/api/client.ts` creates typed Hono client: `hc<AppType>("/")`
 
