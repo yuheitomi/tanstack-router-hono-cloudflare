@@ -1,4 +1,9 @@
-import app from "./app";
+import { Hono } from "hono";
+
+import apiApp from "./app";
+
+const app = new Hono();
+app.route("/", apiApp);
 
 app.get("*", async (c) => {
   const res = await c.env.ASSETS.fetch(c.req.raw);

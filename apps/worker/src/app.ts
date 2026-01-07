@@ -4,7 +4,9 @@ import * as z from "zod/v4";
 
 const app = new Hono()
   .basePath("/api")
-  .get("/health", (c) => c.json({ status: "ok" }))
+  .get("/health", (c) => {
+    return c.json({ status: "ok" });
+  })
   .get("/message", (c) => {
     return c.text("Hello Hono! (Cloudflare)");
   })
