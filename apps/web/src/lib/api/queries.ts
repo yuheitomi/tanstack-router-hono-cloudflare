@@ -1,6 +1,11 @@
-import { useMutation, useQuery } from "@tanstack/react-query";
+import { queryOptions, useMutation, useQuery } from "@tanstack/react-query";
 
 import { client } from "./client";
+
+export const messageQuery = queryOptions({
+  queryKey: ["message"],
+  queryFn: () => client.api.message.$get().then((res) => res.json()),
+});
 
 export function useHealth() {
   return useQuery({
@@ -10,10 +15,7 @@ export function useHealth() {
 }
 
 export function useMessage() {
-  return useQuery({
-    queryKey: ["message"],
-    queryFn: () => client.api.message.$get().then((res) => res.text()),
-  });
+  return useQuery(messageQuery);
 }
 
 export function useEcho() {
