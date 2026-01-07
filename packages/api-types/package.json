@@ -1,0 +1,11 @@
+{
+  "name": "@tanstack-router-hono-cloudflare/api-types",
+  "private": true,
+  "version": "0.0.0",
+  "type": "module",
+  "exports": {
+    ".": {
+      "types": "./src/index.ts"
+    }
+  }
+}
