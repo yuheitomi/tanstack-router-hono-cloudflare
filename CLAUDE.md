@@ -43,7 +43,8 @@ packages/
 
 **Typed API Client**: The web app uses Hono's RPC client for type-safe API calls:
 
-- `packages/api-types/src/index.ts` re-exports `AppType` from the worker
+- Worker exports `AppType` via package exports (`@.../worker/types`)
+- `packages/api-types` depends on worker and re-exports the type
 - `apps/web/src/lib/api/client.ts` creates typed Hono client: `hc<AppType>("/")`
 
 **API Routes**: Defined in `apps/worker/src/app.ts` with `.basePath("/api")`.

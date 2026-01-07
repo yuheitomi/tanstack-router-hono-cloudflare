@@ -122,7 +122,11 @@ importers:
         specifier: ^4.54.0
         version: 4.54.0
 
-  packages/api-types: {}
+  packages/api-types:
+    dependencies:
+      '@tanstack-router-hono-cloudflare/worker':
+        specifier: workspace:*
+        version: link:../../apps/worker
 
 packages:
 
