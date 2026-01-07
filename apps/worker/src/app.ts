@@ -2,7 +2,7 @@ import { zValidator } from "@hono/zod-validator";
 import { Hono } from "hono";
 import * as z from "zod/v4";
 
-const app = new Hono()
+const app = new Hono<{ Bindings: CloudflareBindings }>()
   .basePath("/api")
   .get("/health", (c) => {
     return c.json({ status: "ok" });

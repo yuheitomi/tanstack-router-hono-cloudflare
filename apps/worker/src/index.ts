@@ -2,7 +2,7 @@ import { Hono } from "hono";
 
 import apiApp from "./app";
 
-const app = new Hono();
+const app = new Hono<{ Bindings: CloudflareBindings }>();
 app.route("/", apiApp);
 
 app.get("*", async (c) => {

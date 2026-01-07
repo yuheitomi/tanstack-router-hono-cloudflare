@@ -4,7 +4,7 @@
  */
 {
   "$schema": "node_modules/wrangler/config-schema.json",
-  "name": "worker",
+  "name": "tsr-hono-cf",
   "main": "src/index.ts",
   "compatibility_date": "2026-01-03",
   "assets": {
@@ -13,12 +13,8 @@
   },
   "observability": {
     "enabled": true
-  }
-  /**
-   * Smart Placement
-   * https://developers.cloudflare.com/workers/configuration/smart-placement/#smart-placement
-   */
-  // "placement": {  "mode": "smart" }
+  },
+  "placement": { "mode": "smart" }
   /**
    * Bindings
    * Bindings allow your Worker to interact with resources on the Cloudflare Developer Platform, including
